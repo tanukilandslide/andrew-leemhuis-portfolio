@@ -1,5 +1,6 @@
 <template>
   <div :class="`w-screen bg-${store.backgroundColor}`" ref="container">
+    <nav-bar />
     <main class="max-w-245 pt-5">
       <h1 class="text-white">Blog Standard</h1>
 
@@ -73,6 +74,7 @@
 </template>
 
 <script setup>
+import NavBar from '@/components/NavBar.vue'
 import { useStyleStore } from '@/stores/styles'
 import { onMounted, ref } from 'vue'
 

@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-linkshmewebsite">
     <div class="w-screen flex flex-col sticky">
       <div
@@ -234,6 +235,7 @@
 <script setup>
 import Banner from './components/LinksBanner.vue/'
 import Box from '@/components/Box.vue'
+import NavBar from '@/components/NavBar.vue'
 
 import { useStyleStore } from '@/stores/styles'
 import { useWindowScroll } from '@vueuse/core'

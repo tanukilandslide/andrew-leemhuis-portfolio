@@ -1,5 +1,6 @@
 <template>
   <main class="bg-acquisitionfeewaivers">
+    <NavBar />
     <div class="w-screen flex flex-col sticky pt-5">
       <div
         :class="
@@ -31,7 +32,10 @@
             Chrysler Capital over other auto lenders.
           </p>
 
-          <CarAndCoupon class="w-4/5 mx-auto" alt="A car with a fancy bow attached next to a coupon indicating you can get a $535 discount on that vehicle." />
+          <CarAndCoupon
+            class="w-4/5 mx-auto"
+            alt="A car with a fancy bow attached next to a coupon indicating you can get a $535 discount on that vehicle."
+          />
         </Box>
 
         <Box>
@@ -54,7 +58,10 @@
         <Box>
           <h2>Lender, Dealer, and Customer Relationship</h2>
 
-          <LenderDealerCustomerRelationship class="w-full sm:w-4/5 mx-auto" alt="A triangle indicating the relationship between Chrysler Captital and it's two customers: car dealerships and car shoppers"/>
+          <LenderDealerCustomerRelationship
+            class="w-full sm:w-4/5 mx-auto"
+            alt="A triangle indicating the relationship between Chrysler Captital and it's two customers: car dealerships and car shoppers"
+          />
         </Box>
 
         <Box>
@@ -398,6 +405,7 @@ import CartIcon from '@/assets/acquisition-fee-wavers/12-cart-icon.svg'
 
 import { useStyleStore } from '@/stores/styles'
 import { useWindowScroll } from '@vueuse/core'
+import NavBar from '@/components/NavBar.vue'
 
 const windowScroll = useWindowScroll()
 

@@ -1,9 +1,10 @@
 <template>
+  <NavBar />
   <main
     :class="
       stitchCounter === stitchGoal && !inputStitchGoal
-        ? ' bg-green-900 screen-height'
-        : 'bg-winter screen-height'
+        ? ' bg-green-900 min-h-screen'
+        : 'bg-winter min-h-screen'
     "
   >
     <div class="mx-auto w-screen h-fit justify-center flex">
@@ -78,6 +79,7 @@
 </template>
 
 <script setup>
+import NavBar from '@/components/NavBar.vue'
 import { useStyleStore } from '@/stores/styles'
 import { ref, onMounted } from 'vue'
 

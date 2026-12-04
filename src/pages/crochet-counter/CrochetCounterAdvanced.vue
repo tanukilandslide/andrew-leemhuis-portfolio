@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-winter">
     <div class="mx-auto w-screen justify-center flex min-h-[92.5vh]">
       <div v-if="inputStitchGoal" class="w-screen flex flex-col gap-3 justify-start items-center">
@@ -413,6 +414,7 @@
 import { useStyleStore } from '@/stores/styles'
 import { ref, reactive, onMounted, watch } from 'vue'
 import { onKeyUp, onKeyDown } from '@vueuse/core'
+import NavBar from '@/components/NavBar.vue'
 
 const store = useStyleStore()
 

@@ -1,6 +1,7 @@
 <template>
-  <div :class="` bg-${store.backgroundColor}`">
-    <main :class="`max-w-245 h-[95vh]`">
+  <div :class="`min-h-screen bg-${store.backgroundColor}`">
+    <NavBar class="z-1"></NavBar>
+    <main :class="`max-w-245`">
       <div class="flex flex-col justify-between h-[90vh]">
         <div class="mt-20 px-5 lg:px-0 flex flex-col md:flex-row gap-20">
           <img
@@ -71,6 +72,8 @@
 </template>
 
 <script setup>
+import NavBar from '@/components/NavBar.vue'
+
 import { useStyleStore } from '@/stores/styles'
 import LinkedIn from '/public/about/linkedIn-logo.svg'
 import GitHub from '/public/about/github.svg'
