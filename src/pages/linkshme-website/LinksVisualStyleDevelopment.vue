@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-linkshmewebsite">
     <div class="w-screen flex flex-col sticky">
       <div
@@ -222,6 +223,7 @@ import CloudSketch from '@/assets/links-hme/28_feature-banner-cloud-connectivity
 
 import Billing from '@/assets/links-hme/29_feature-banner-automatic-real-time-billing.png'
 import BillingSketch from '@/assets/links-hme/30_feature-banner-automatic-real-time-billing_sketch.jpg'
+import NavBar from '@/components/NavBar.vue'
 
 const windowScroll = useWindowScroll()
 

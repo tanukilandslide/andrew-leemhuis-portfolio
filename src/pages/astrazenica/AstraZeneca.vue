@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-astrazeneca">
     <div class="w-screen flex flex-col sticky pt-5">
       <div
@@ -221,6 +222,7 @@ import DataInput from '@/assets/astrazeneca/17-data-input.svg'
 
 import { useStyleStore } from '@/stores/styles'
 import { useWindowScroll } from '@vueuse/core'
+import NavBar from '@/components/NavBar.vue'
 
 const store = useStyleStore()
 

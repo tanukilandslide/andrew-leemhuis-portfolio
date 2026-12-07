@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-zaiko">
     <div class="w-screen flex flex-col sticky sm:pt-5">
       <div
@@ -263,6 +264,7 @@ import { useScroll, useWindowScroll, useElementSize } from '@vueuse/core'
 import { ref, useTemplateRef, watch } from 'vue'
 
 import Lightmode from '@/assets/zaiko-admin-assets/lightmode.svg'
+import NavBar from '@/components/NavBar.vue'
 
 const store = useStyleStore()
 

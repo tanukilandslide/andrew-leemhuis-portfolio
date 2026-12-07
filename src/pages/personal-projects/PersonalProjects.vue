@@ -1,6 +1,7 @@
 <template>
   <div :class="'w-screen bg-' + store.backgroundColor">
-    <main class="max-w-245 min-h-[95vh] mx-auto px-3">
+    <NavBar />
+    <main class="max-w-245 mx-auto px-3">
       <div class="flex flex-col gap-5 align-center">
         <div class="flex justify-between flex-wrap">
           <div
@@ -52,6 +53,7 @@ import SketchLeighton from '/personal-projects/sketches/02-leighton-on-a-mountai
 import SketchHelmetSciFi from '/personal-projects/sketches/03-sci-fi-helmet.jpg'
 import SketchHelmet from '/personal-projects/sketches/04-helmet.jpg'
 import SketchPotter from '/personal-projects/sketches/05-pottery-throwdown-pickup.jpg'
+import NavBar from '@/components/NavBar.vue'
 
 const store = useStyleStore()
 

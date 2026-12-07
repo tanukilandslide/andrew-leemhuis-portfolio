@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-loanprogresssimulator">
     <div class="w-screen flex flex-col sticky pt-5">
       <div
@@ -309,6 +310,7 @@ import InterestPerception from '@/assets/loan-progress-simulator/01_interest_per
 import InterestReality from '@/assets/loan-progress-simulator/02_interest_reality.svg'
 import Analytics from '@/assets/loan-progress-simulator/07_analytics.svg'
 import { useWindowScroll } from '@vueuse/core'
+import NavBar from '@/components/NavBar.vue'
 
 const windowScroll = useWindowScroll()
 

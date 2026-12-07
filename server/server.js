@@ -8,7 +8,7 @@ import { createClient } from '@supabase/supabase-js'
 
 const app = express()
 
-const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY)
+// const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY)
 
 const router = express.Router()
 
@@ -25,7 +25,7 @@ app.use((req, res, next) => {
 
 app.use(express.json())
 
-app.use('/blogs', blogsRouter(supabase))
+// app.use('/blogs', blogsRouter(supabase))
 
 router.get('/', (req, res) => {
   res.send('Hello from Express')

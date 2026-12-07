@@ -1,5 +1,6 @@
 <template>
-  <div :class="'w-screen screen-height bg-' + store.backgroundColor">
+  <div :class="'min-w-screen h-fit w-fit min-h-screen bg-' + store.backgroundColor">
+    <NavBar class="z-1"></NavBar>
     <main :class="'max-w-245 bg-' + store.backgroundColor">
       <div :class="`flex z-1 flex-wrap content-center justify-center gap-20 py-20`">
         <RouterLink class="no-underline z-1" to="/zaiko-admin">
@@ -46,6 +47,7 @@
 
 <script setup>
 import ProjectItem from './components/ProjectItem.vue'
+import NavBar from '@/components/NavBar.vue'
 
 import ZaikoLogo from '@/assets/icons/zaiko-logo.svg'
 import AstraZenecaLogo from '@/assets/icons/astrazeneca-logo.svg'

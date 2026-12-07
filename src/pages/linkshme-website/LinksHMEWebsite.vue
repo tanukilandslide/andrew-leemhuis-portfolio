@@ -1,5 +1,6 @@
 <template>
-  <div :class="'w-screen h-[95vh] bg-' + store.backgroundColor">
+  <div :class="'w-screen min-h-screen bg-' + store.backgroundColor">
+    <NavBar />
     <banner />
     <main class="max-w-245 bg-linkshmewebsite h-fit">
       <Box :style="'flex flex-col-reverse lg:flex-row m-0 bg-white rounded-2xl'">
@@ -56,6 +57,8 @@
 </template>
 
 <script setup>
+import NavBar from '@/components/NavBar.vue'
+
 import Banner from './components/LinksBanner.vue'
 import Box from '@/components/Box.vue'
 import { useStyleStore } from '@/stores/styles'

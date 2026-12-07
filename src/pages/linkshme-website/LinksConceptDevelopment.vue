@@ -1,4 +1,5 @@
 <template>
+  <NavBar />
   <main class="bg-linkshmewebsite">
     <div class="w-screen flex flex-col sticky">
       <div
@@ -233,6 +234,7 @@ import { useStyleStore } from '@/stores/styles'
 import { useWindowScroll } from '@vueuse/core'
 
 import CompetitiveAnalysis from '@/assets/links-hme/11_voice_and_tone_comparison.svg'
+import NavBar from '@/components/NavBar.vue'
 
 const windowScroll = useWindowScroll()
 
