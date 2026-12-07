@@ -124,24 +124,24 @@ function selectBlog(blogId) {
   blog.contentVisible = true
 }
 
-function handleSubmit() {
-  const newProduct = {
-    name: name.value,
-    price: price.value,
-  }
+// function handleSubmit() {
+//   const newProduct = {
+//     name: name.value,
+//     price: price.value,
+//   }
 
-  fetch('http://localhost:3000/products', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(newProduct),
-  })
-    .then((response) => response.json())
-    .then((data) => {
-      console.log('Response from server: ', data)
-    })
-}
+//   fetch('http://localhost:3000/products', {
+//     method: 'POST',
+//     headers: {
+//       'Content-Type': 'application/json',
+//     },
+//     body: JSON.stringify(newProduct),
+//   })
+//     .then((response) => response.json())
+//     .then((data) => {
+//       console.log('Response from server: ', data)
+//     })
+// }
 
 async function tryHandleSubmit() {
   const newBlog = {
