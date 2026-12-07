@@ -1,5 +1,5 @@
 <template>
-  <div :class="'w-screen overflow-hidden overscroll-none h-screen bg-' + store.backgroundColor">
+  <div :class="'min-w-screen h-fit w-fit min-h-screen bg-' + store.backgroundColor">
     <NavBar class="z-1"></NavBar>
     <main :class="'max-w-245 bg-' + store.backgroundColor">
       <div :class="`flex z-1 flex-wrap content-center justify-center gap-20 py-20`">

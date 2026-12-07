@@ -402,9 +402,9 @@ console.log(currentSeason.value)
   /* z-index: -1; */
   position: absolute;
   overflow: hidden;
-  right: 0;
+  right: 8%;
 
-  bottom: 5%;
+  bottom: 20%;
   height: 50vh;
   fill: none;
   stroke: #fff;
