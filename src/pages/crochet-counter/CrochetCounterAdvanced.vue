@@ -612,6 +612,8 @@ onMounted(() => {
     stitchRhythm = []
   }
 })
+
+document.documentElement.style.backgroundColor = '#3a6185'
 </script>
 
 <style scoped>

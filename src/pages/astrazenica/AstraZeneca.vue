@@ -228,11 +228,8 @@ const store = useStyleStore()
 
 const windowScroll = useWindowScroll()
 
+document.documentElement.style.backgroundColor = '#7f1f50'
+
 store.setNavbarColor('astrazeneca')
 store.setBackgroundColor('astrazeneca')
 </script>
-
-<!-- <script
-  src="https://unpkg.com/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js"
-  type="module"
-></script> -->

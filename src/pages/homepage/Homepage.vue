@@ -64,12 +64,12 @@ const store = useStyleStore()
 
 const season = new Date().getMonth() + 1
 
-const navbarHeight = store.navbarHeight
-
 if (4 <= season && season <= 9) {
   store.setCurrentSeason('summer')
+  document.documentElement.style.backgroundColor = '#914626'
 } else {
   store.setCurrentSeason('winter')
+  document.documentElement.style.backgroundColor = '#3a6185'
 }
 
 let currentSeason = store.currentSeason
@@ -77,9 +77,3 @@ let currentSeason = store.currentSeason
 store.setNavbarColor(currentSeason)
 store.setBackgroundColor(currentSeason)
 </script>
-
-<style scoped>
-.screen-height {
-  height: calc(100vh - v-bind(navbarHeight + 'px'));
-}
-</style>

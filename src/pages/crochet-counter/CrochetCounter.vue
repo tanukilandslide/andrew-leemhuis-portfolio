@@ -140,10 +140,6 @@ onMounted(() => {
     inputStitchGoal.value = false
   }
 })
-</script>
 
-<style scoped>
-.screen-height {
-  height: calc(100vh - v-bind(navbarHeight + 'px'));
-}
-</style>
+document.documentElement.style.backgroundColor = '#3a6185'
+</script>

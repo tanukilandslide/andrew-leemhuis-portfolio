@@ -240,6 +240,8 @@ const windowScroll = useWindowScroll()
 
 const store = useStyleStore()
 
+document.documentElement.style.backgroundColor = '#e2f4fa'
+
 store.setNavbarColor('linkshmewebsite-navbar')
 store.setBackgroundColor('linkshmewebsite')
 </script>

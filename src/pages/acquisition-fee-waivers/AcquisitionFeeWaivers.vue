@@ -411,6 +411,8 @@ const windowScroll = useWindowScroll()
 
 const store = useStyleStore()
 
+document.documentElement.style.backgroundColor = '#2e76ad'
+
 store.setNavbarColor('acquisitionfeewaivers')
 
 store.setBackgroundColor('acquisitionfeewaivers')

@@ -305,6 +305,8 @@ const jumpToFrame = (frame) => {
   timeline.value.goToAndStop(frame, true)
 }
 
+document.documentElement.style.backgroundColor = '#1f2128'
+
 store.setNavbarColor('zaiko')
 store.setBackgroundColor('zaiko')
 </script>

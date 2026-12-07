@@ -86,6 +86,8 @@ import AfterEffectsLogo from '/public/about/adobe-after-effects-logo.svg'
 
 const store = useStyleStore()
 
+document.documentElement.style.backgroundColor = '#fff'
+
 store.setNavbarColor('loanprogresssimulator-navbar')
 store.setBackgroundColor('none')
 </script>
